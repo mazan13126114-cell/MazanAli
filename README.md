@@ -24,7 +24,6 @@
 
 ## 📂 Projects
 - 🚧 Currently working on:
-  - Fighter Jet Security System (Arduino + sensors)
   - Movie Recommendation App (WPF)
   - Web development projects  
 
@@ -38,7 +37,7 @@
 ---
 
 ## 📫 Connect With Me
-- LinkedIn: (add your link here)
+- LinkedIn: (https://www.linkedin.com/in/mazan-ali-4114a5385/)
 
 ---
 
