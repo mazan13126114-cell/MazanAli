@@ -1,44 +1,36 @@
-# 👋 Hi, I'm Mazan Ali
+# Hi, I'm Mazan Ali 👋
 
-🎓 Data Science student in Belgium  
-💻 Passionate about Web Development & Backend Systems  
-🚀 Currently building projects to improve real-world skills  
+**Data Science student at Thomas More University (Antwerp, Belgium)** with a focus on data analysis, visualisation and business intelligence.
 
----
+I like turning raw data into clear, useful insights, and I'm looking for a **Data Analyst internship starting February 2027**.
 
-## 🧠 About Me
-- 🌍 Originally from Pakistan  
-- 📊 Interested in Data Analysis & Machine Learning  
-- 🛠️ Learning full-stack development (HTML, CSS, JS, C#)  
-- 📈 Goal: Become a skilled developer and build impactful applications  
+## 🔭 What I work with
 
----
+**Data & analytics:** Python (Pandas, NumPy, Matplotlib) · SQL · Power BI · Excel
+**Databases:** MySQL · SQL Server
+**Web & backend:** Vue.js · Node.js · Express.js · ASP.NET Core · REST APIs
+**Tools:** Git · GitHub · Node-RED · Docker (basic) · VS Code · Visual Studio
 
-## 🛠️ Tech Stack
-- 💻 Languages: Python, JavaScript, C#  
-- 🌐 Frontend: HTML, CSS  
-- 🗄️ Databases: SQL  
-- ⚙️ Tools: Git, GitHub, Node-RED  
+## 📊 Featured project
 
----
+### [Reptiles & Amphibians – Brabant Wallon](https://github.com/mazan13126114-cell/Reptiles_and_amphibians-Brabant_Wallon)
+A Python tool that retrieves species observations for Walloon Brabant, cleans the data and produces seasonal charts, an interactive map and an automated PDF species report, with the data flow automated in Node-RED.
+`Python` `Pandas` `Matplotlib` `Node-RED`
 
-## 📂 Projects
-- 🚧 Currently working on:
-  - Movie Recommendation App (WPF)
-  - Web development projects  
+## 🛠️ Other projects
 
----
+- **[LawFirm Management System](https://github.com/mazan13126114-cell/lawfirmfrontend)**: full-stack app for managing legal cases and clients (Vue.js frontend, [Express.js backend](https://github.com/mazan13126114-cell/lawfirmbackend))
+- **[Eurosong frontend](https://github.com/mazan13126114-cell/eurosongfront)**: Vue.js project
+- **[ProjectProposals](https://github.com/mazan13126114-cell/ProjectProposals)**: HTML project proposals
 
-## 📈 GitHub Goals
-- Build real-world projects  
-- Improve coding consistency  
-- Learn advanced backend systems  
+## 🌱 Currently
 
----
+- Building more data-focused projects with Python and Power BI
+- Strengthening my SQL and exploratory data analysis
+- Learning Dutch (I'm already fluent in English and native in Urdu)
 
-## 📫 Connect With Me
-- LinkedIn: (https://www.linkedin.com/in/mazan-ali-4114a5385/)
+## 📫 Get in touch
 
----
-
-⭐ Always learning, building, and improving!
+- Email: mazan13126114@gmail.com
+- LinkedIn: add your link here
+- Based in Antwerp, Belgium
